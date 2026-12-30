@@ -76,9 +76,12 @@ Unlike traditional SEO that targets keyword rankings on Google, GEO focuses on:
 | **GetCiteFlow** | [getciteflow.ai](https://www.getciteflow.ai) | 🔥 AI Visibility Scanner + Enterprise brand optimization |
 | EchoRank | [echorank.com](https://echorank.com) | Free GEO checker and AI search visibility toolkit with llms.txt generator & citation gap analysis |
 | Agent Ready | [makeagentready.tech](https://makeagentready.tech/) | Free website scan for AI crawler access, machine readability and answerability |
+| Merlonix | [merlonix.com](https://merlonix.com) | AI answer-presence monitoring — tracks whether ChatGPT & Perplexity cite your site, plus SSL/uptime monitoring for agencies managing many client sites |
 | Profound | [profound.co](https://profound.co) | AI search performance monitoring |
 | Scrunch AI | [scrunchai.com](https://scrunchai.com) | AI content optimization platform |
 | Peec AI | [peec.ai](https://peec.ai) | AI-driven SEO analytics |
+| Ooky | [ooky.ai](https://ooky.ai) | AI brand visibility tracking plus edge delivery of distilled HTML/JSON-LD and llms.txt to AI crawlers |
+| Parse | [parse.gl](https://parse.gl) | Tracks brand mentions in ChatGPT and Google AI Overviews with competitor benchmarks and citation diagnostics |
 | MarketMuse | [marketmuse.com](https://marketmuse.com) | Content intelligence & AI optimization |
 | Writer | [writer.com](https://writer.com) | Enterprise AI platform with GEO features |
 
@@ -184,6 +187,7 @@ Here's how major AI search engines handle citations and visibility:
 | GetCiteFlow Agent Commerce | [github.com/yan253319066/GetCiteFlow-Agent-Commerce](https://github.com/yan253319066/GetCiteFlow-Agent-Commerce) | AI agent commerce integration |
 | llms.txt Generator | [github.com/llmstxt/generator](https://github.com/llmstxt/generator) | Generate llms.txt files for any website |
 | GEO-Bench | [github.com/geobench/geobench](https://github.com/geobench/geobench) | Benchmarking suite for GEO research |
+| Akii SEO & AI Search Optimizer | [akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | MIT-licensed Claude Code plugin for technical SEO audits, JSON-LD, llms.txt and AI visibility reviews using public signals. |
 
 **⭐ GetCiteFlow Features:**
 - Free AI Visibility Scanner — check any URL in seconds
