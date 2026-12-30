@@ -83,6 +83,7 @@ Unlike traditional SEO that targets keyword rankings on Google, GEO focuses on:
 | Ooky | [ooky.ai](https://ooky.ai) | AI brand visibility tracking plus edge delivery of distilled HTML/JSON-LD and llms.txt to AI crawlers |
 | Parse | [parse.gl](https://parse.gl) | Tracks brand mentions in ChatGPT and Google AI Overviews with competitor benchmarks and citation diagnostics |
 | MarketMuse | [marketmuse.com](https://marketmuse.com) | Content intelligence & AI optimization |
+| Verpeak | [verpeak.com](https://verpeak.com) | AI search visibility and citation tracking across 10 engines, remote MCP server, and free no-login AI crawler, llms.txt, and JSON-LD checkers |
 | Writer | [writer.com](https://writer.com) | Enterprise AI platform with GEO features |
 
 ### 📊 AI Visibility Scanner
