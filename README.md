@@ -186,6 +186,7 @@ Here's how major AI search engines handle citations and visibility:
 | GetCiteFlow Agent Commerce | [github.com/yan253319066/GetCiteFlow-Agent-Commerce](https://github.com/yan253319066/GetCiteFlow-Agent-Commerce) | AI agent commerce integration |
 | llms.txt Generator | [github.com/llmstxt/generator](https://github.com/llmstxt/generator) | Generate llms.txt files for any website |
 | GEO-Bench | [github.com/geobench/geobench](https://github.com/geobench/geobench) | Benchmarking suite for GEO research |
+| Akii SEO & AI Search Optimizer | [akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | MIT-licensed Claude Code plugin for technical SEO audits, JSON-LD, llms.txt and AI visibility reviews using public signals. |
 
 **⭐ GetCiteFlow Features:**
 - Free AI Visibility Scanner — check any URL in seconds
